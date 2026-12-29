@@ -1,0 +1,93 @@
+{
+  "places": {
+    "er": [
+      "Emergency",
+      "Look for the Emergency sign.",
+      "அவசரப் பிரிவு",
+      "அவசரப் பிரிவு அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ],
+    "reg": [
+      "Registration",
+      "Look for the Registration sign.",
+      "பதிவு",
+      "பதிவு அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ],
+    "wait": [
+      "Waiting area",
+      "Look for the Waiting area sign.",
+      "காத்திருப்புப் பகுதி",
+      "காத்திருப்புப் பகுதி அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ],
+    "doc": [
+      "Doctor consultation",
+      "Look for the Doctor consultation sign.",
+      "மருத்துவர் ஆலோசனை",
+      "மருத்துவர் ஆலோசனை அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ],
+    "lab": [
+      "Laboratory",
+      "Look for the Laboratory sign.",
+      "ஆய்வகம்",
+      "ஆய்வகம் அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ],
+    "xray": [
+      "X-ray",
+      "Look for the X-ray sign.",
+      "எக்ஸ்ரே",
+      "எக்ஸ்ரே அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ],
+    "med": [
+      "Pharmacy",
+      "Look for the Pharmacy sign.",
+      "மருந்தகம்",
+      "மருந்தகம் அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ],
+    "wc": [
+      "Toilets",
+      "Look for the Toilets sign.",
+      "கழிப்பறை",
+      "கழிப்பறை அறிவிப்புப் பலகையைப் பார்க்கவும்."
+    ]
+  },
+  "visits": [
+    [
+      "General check-up",
+      "பொதுப் பரிசோதனை",
+      [
+        "reg",
+        "wait",
+        "doc",
+        "med"
+      ]
+    ],
+    [
+      "Blood test",
+      "இரத்தப் பரிசோதனை",
+      [
+        "reg",
+        "doc",
+        "lab",
+        "doc",
+        "med"
+      ]
+    ],
+    [
+      "X-ray",
+      "எக்ஸ்ரே",
+      [
+        "reg",
+        "doc",
+        "xray",
+        "doc",
+        "med"
+      ]
+    ],
+    [
+      "Emergency",
+      "அவசரம்",
+      [
+        "er"
+      ]
+    ]
+  ]
+}
